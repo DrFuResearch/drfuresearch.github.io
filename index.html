@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #FAF7F0; }
+    body { font-family: 'Work Sans', sans-serif; color: #24312A; -webkit-font-smoothing: antialiased; }
+    a { color: #1B4332; }
+    a:hover { color: #8A7B4F; }
+    ::selection { background: #1B4332; color: #FAF7F0; }
+  </style>
+</helmet>
+
+<!-- ============ NAV ============ -->
+<nav data-screen-label="Navigation" style="position:sticky;top:0;z-index:50;background:rgba(250,247,240,0.94);backdrop-filter:blur(8px);border-bottom:1px solid #E7E1D2">
+  <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="index.html" style="font-family:'Libre Baskerville',serif;font-size:17px;font-weight:700;text-decoration:none;color:#1B4332">[Your Name]</a>
+    <div style="display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;font-weight:500">
+      <a href="modules.html" style="text-decoration:none">Modules</a>
+      <a href="research.html" style="text-decoration:none">Research</a>
+      <a href="supervision.html" style="text-decoration:none">Supervision</a>
+      <a href="publications.html" style="text-decoration:none">Publications</a>
+      <a href="activity.html" style="text-decoration:none">Activity</a>
+      <a href="gallery.html" style="text-decoration:none">Gallery</a>
+      <a href="about.html" style="text-decoration:none">About</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header data-screen-label="Hero" style="background:#1B4332;color:#F7F4EC">
+  <div style="max-width:1160px;margin:0 auto;padding:96px 24px 88px 24px">
+    <p style="margin:0 0 18px 0;font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#C9BC8F">Academic Portfolio</p>
+    <h1 style="margin:0 0 20px 0;font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(38px,5.5vw,60px);line-height:1.15;max-width:820px">[Your Name]</h1>
+    <p style="margin:0 0 36px 0;font-size:17px;line-height:1.7;font-weight:300;max-width:620px;color:#DDD6C4">[One-sentence description of your research field and affiliation.] Teaching, research and open resources, collected in one place.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <a href="gallery.html" style="text-decoration:none;background:#C9BC8F;color:#1B4332;font-weight:600;font-size:14px;padding:13px 26px;border-radius:6px">Explore the Gallery</a>
+      <a href="publications.html" style="text-decoration:none;border:1px solid #5A745F;color:#F7F4EC;font-weight:500;font-size:14px;padding:13px 26px;border-radius:6px">View Publications</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SECTION INDEX ============ -->
+<main data-screen-label="Section Index" style="max-width:1160px;margin:0 auto;padding:32px 24px 72px 24px">
+
+  <a href="modules.html" style="text-decoration:none;display:flex;align-items:baseline;gap:26px;padding:34px 8px;border-bottom:1px solid #E7E1D2">
+    <span style="font-size:13px;font-weight:600;color:#8A7B4F;flex:0 0 32px">01</span>
+    <span style="flex:1 1 auto;min-width:220px">
+      <span style="display:block;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;margin-bottom:6px">Modules</span>
+      <span style="display:block;font-size:14.5px;line-height:1.6;color:#5C665C;max-width:560px">Lecture slides, worksheets and assignments for the modules I teach.</span>
+    </span>
+    <span style="font-size:14px;font-weight:500;color:#8A7B4F;white-space:nowrap">Open →</span>
+  </a>
+
+  <a href="research.html" style="text-decoration:none;display:flex;align-items:baseline;gap:26px;padding:34px 8px;border-bottom:1px solid #E7E1D2">
+    <span style="font-size:13px;font-weight:600;color:#8A7B4F;flex:0 0 32px">02</span>
+    <span style="flex:1 1 auto;min-width:220px">
+      <span style="display:block;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;margin-bottom:6px">Research</span>
+      <span style="display:block;font-size:14.5px;line-height:1.6;color:#5C665C;max-width:560px">Current and past research projects, with open data and appendices.</span>
+    </span>
+    <span style="font-size:14px;font-weight:500;color:#8A7B4F;white-space:nowrap">Open →</span>
+  </a>
+
+  <a href="supervision.html" style="text-decoration:none;display:flex;align-items:baseline;gap:26px;padding:34px 8px;border-bottom:1px solid #E7E1D2">
+    <span style="font-size:13px;font-weight:600;color:#8A7B4F;flex:0 0 32px">03</span>
+    <span style="flex:1 1 auto;min-width:220px">
+      <span style="display:block;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;margin-bottom:6px">Supervision</span>
+      <span style="display:block;font-size:14.5px;line-height:1.6;color:#5C665C;max-width:560px">Information and topics for prospective and current research students.</span>
+    </span>
+    <span style="font-size:14px;font-weight:500;color:#8A7B4F;white-space:nowrap">Open →</span>
+  </a>
+
+  <a href="publications.html" style="text-decoration:none;display:flex;align-items:baseline;gap:26px;padding:34px 8px;border-bottom:1px solid #E7E1D2">
+    <span style="font-size:13px;font-weight:600;color:#8A7B4F;flex:0 0 32px">04</span>
+    <span style="flex:1 1 auto;min-width:220px">
+      <span style="display:block;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;margin-bottom:6px">Publications</span>
+      <span style="display:block;font-size:14.5px;line-height:1.6;color:#5C665C;max-width:560px">Journal articles, conference papers and preprints, with linked appendices.</span>
+    </span>
+    <span style="font-size:14px;font-weight:500;color:#8A7B4F;white-space:nowrap">Open →</span>
+  </a>
+
+  <a href="activity.html" style="text-decoration:none;display:flex;align-items:baseline;gap:26px;padding:34px 8px;border-bottom:1px solid #E7E1D2">
+    <span style="font-size:13px;font-weight:600;color:#8A7B4F;flex:0 0 32px">05</span>
+    <span style="flex:1 1 auto;min-width:220px">
+      <span style="display:block;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;margin-bottom:6px">Activity</span>
+      <span style="display:block;font-size:14.5px;line-height:1.6;color:#5C665C;max-width:560px">Academic events, administration and academic service.</span>
+    </span>
+    <span style="font-size:14px;font-weight:500;color:#8A7B4F;white-space:nowrap">Open →</span>
+  </a>
+
+  <a href="gallery.html" style="text-decoration:none;display:flex;align-items:baseline;gap:26px;padding:34px 8px;border-bottom:1px solid #E7E1D2">
+    <span style="font-size:13px;font-weight:600;color:#8A7B4F;flex:0 0 32px">06</span>
+    <span style="flex:1 1 auto;min-width:220px">
+      <span style="display:block;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;margin-bottom:6px">Gallery</span>
+      <span style="display:block;font-size:14.5px;line-height:1.6;color:#5C665C;max-width:560px">Visual results from my studies, beginning with the Cross-Platform AI Image-Generation Study.</span>
+    </span>
+    <span style="font-size:14px;font-weight:500;color:#8A7B4F;white-space:nowrap">Open →</span>
+  </a>
+
+  <a href="about.html" style="text-decoration:none;display:flex;align-items:baseline;gap:26px;padding:34px 8px">
+    <span style="font-size:13px;font-weight:600;color:#8A7B4F;flex:0 0 32px">07</span>
+    <span style="flex:1 1 auto;min-width:220px">
+      <span style="display:block;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;margin-bottom:6px">About</span>
+      <span style="display:block;font-size:14.5px;line-height:1.6;color:#5C665C;max-width:560px">Background, contact details and useful links.</span>
+    </span>
+    <span style="font-size:14px;font-weight:500;color:#8A7B4F;white-space:nowrap">Open →</span>
+  </a>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer data-screen-label="Footer" style="background:#14352A;color:#E9E4D6">
+  <div style="max-width:1160px;margin:0 auto;padding:40px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
+    <div style="font-size:13.5px;line-height:1.8;color:#B9B49F">[Your Name] · [Department, University]<br>[your.email@university.ac.uk]</div>
+    <div style="display:flex;gap:20px;font-size:13.5px;font-weight:500">
+      <a href="about.html" style="color:#C9BC8F">About</a>
+      <a href="#" style="color:#C9BC8F">ORCID</a>
+      <a href="#" style="color:#C9BC8F">Google Scholar</a>
+    </div>
+  </div>
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px 28px 24px;font-size:12px;line-height:1.8;color:#8FA396">© 2026 [Your Name]. All rights reserved.</div>
+</footer>
+</x-dc>
+</body>
+</html>

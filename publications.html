@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications — Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #FAF7F0; }
+    body { font-family: 'Work Sans', sans-serif; color: #24312A; -webkit-font-smoothing: antialiased; }
+    a { color: #1B4332; }
+    a:hover { color: #8A7B4F; }
+    ::selection { background: #1B4332; color: #FAF7F0; }
+    summary::-webkit-details-marker { color: #8A7B4F; }
+  </style>
+</helmet>
+
+<!-- ============ NAV ============ -->
+<nav data-screen-label="Navigation" style="position:sticky;top:0;z-index:50;background:rgba(250,247,240,0.94);backdrop-filter:blur(8px);border-bottom:1px solid #E7E1D2">
+  <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="index.html" style="font-family:'Libre Baskerville',serif;font-size:17px;font-weight:700;text-decoration:none;color:#1B4332">[Your Name]</a>
+    <div style="display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;font-weight:500">
+      <a href="modules.html" style="text-decoration:none">Modules</a>
+      <a href="research.html" style="text-decoration:none">Research</a>
+      <a href="supervision.html" style="text-decoration:none">Supervision</a>
+      <a href="publications.html" style="text-decoration:none;color:#8A7B4F">Publications</a>
+      <a href="activity.html" style="text-decoration:none">Activity</a>
+      <a href="gallery.html" style="text-decoration:none">Gallery</a>
+      <a href="about.html" style="text-decoration:none">About</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ PAGE HEADER ============ -->
+<header data-screen-label="Publications Header" style="background:#1B4332;color:#F7F4EC">
+  <div style="max-width:1160px;margin:0 auto;padding:56px 24px 48px 24px">
+    <p style="margin:0 0 12px 0;font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#C9BC8F">Section 04</p>
+    <h1 style="margin:0 0 14px 0;font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(30px,4.5vw,44px);line-height:1.15">Publications</h1>
+    <p style="margin:0;font-size:15.5px;line-height:1.7;font-weight:300;max-width:640px;color:#DDD6C4">Journal articles, conference papers and preprints. Supplementary appendices are collected at the foot of this page.</p>
+  </div>
+</header>
+
+<!-- ============ SUB BUTTONS ============ -->
+<div data-screen-label="Publication Tabs" style="background:#F0EBDE;border-bottom:1px solid #E2DBC8">
+  <div style="max-width:1160px;margin:0 auto;padding:18px 24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+    <span style="font-size:11.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#8A7B4F;margin-right:8px">On this page</span>
+    <a href="#publication-list" style="text-decoration:none;border-radius:999px;padding:9px 18px;font-size:13.5px;font-weight:600;background:#1B4332;color:#F7F4EC;border:1px solid #1B4332">Publications</a>
+    <a href="#appendices" style="text-decoration:none;border-radius:999px;padding:9px 18px;font-size:13.5px;font-weight:600;background:#FFFFFF;color:#1B4332;border:1px solid #CFC8B4">Appendices</a>
+  </div>
+</div>
+
+<main style="max-width:1160px;margin:0 auto;padding:56px 24px 80px 24px">
+
+  <!-- ============ PUBLICATION LIST ============ -->
+  <section id="publication-list" data-screen-label="Publication List">
+    <h2 style="margin:0 0 22px 0;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">Publications</h2>
+
+    <article style="background:#FFFFFF;border:1px solid #E7E1D2;border-radius:12px;padding:26px 28px;margin-bottom:16px">
+      <p style="margin:0 0 8px 0;font-size:11.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#8A7B4F">Journal Article · Published [12 July 2026]</p>
+      <h3 style="margin:0 0 8px 0;font-family:'Libre Baskerville',serif;font-size:19px;font-weight:700;color:#1B4332;line-height:1.45">[Title of the article]</h3>
+      <p style="margin:0 0 10px 0;font-size:13.5px;color:#5C665C">[Authors] · [Journal name, volume(issue), pages]</p>
+      <p style="margin:0 0 16px 0;font-size:14px;line-height:1.7;color:#4A554A;max-width:720px">[One- or two-sentence summary of the paper.]</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:13px;font-weight:600">
+        <a href="#" style="color:#8A7B4F;text-decoration:none">Full text (PDF) ↓</a>
+        <a href="#" style="color:#8A7B4F;text-decoration:none">DOI ↗</a>
+        <a href="#appendix-a" style="color:#8A7B4F;text-decoration:none">Appendix A ↓</a>
+      </div>
+
+      <!-- ============ HOW TO CITE ============ -->
+      <details style="margin-top:18px;border-top:1px solid #EEE8DA">
+        <summary style="cursor:pointer;padding:12px 0 4px 0;font-size:13px;font-weight:600;color:#1B4332">How to cite</summary>
+        <div style="display:flex;flex-direction:column;gap:10px;padding:10px 0 4px 0">
+          <div style="display:flex;gap:14px;align-items:flex-start;background:#FAF7F0;border:1px solid #EEE8DA;border-radius:8px;padding:12px 14px">
+            <span style="flex:0 0 60px;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#8A7B4F;padding-top:3px">APA 7</span>
+            <span ref="{{ apaRef }}" style="flex:1;font-size:13px;line-height:1.65;color:#3A473C">[Surname], [A. B.] (2026). [Title of the article]. <em>[Journal Name]</em>, [volume]([issue]), [pages]. https://doi.org/[10.xxxx/xxxxx]</span>
+            <button onClick="{{ copyApa }}" style="flex:0 0 auto;font-family:'Work Sans',sans-serif;font-size:12px;font-weight:600;padding:6px 14px;border-radius:999px;border:1px solid #CFC8B4;background:#FFFFFF;color:#1B4332;cursor:pointer" style-hover="background:#1B4332;color:#F7F4EC;border-color:#1B4332">{{ apaCopyLabel }}</button>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start;background:#FAF7F0;border:1px solid #EEE8DA;border-radius:8px;padding:12px 14px">
+            <span style="flex:0 0 60px;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#8A7B4F;padding-top:3px">Harvard</span>
+            <span ref="{{ harvardRef }}" style="flex:1;font-size:13px;line-height:1.65;color:#3A473C">[Surname], [A.B.] (2026) '[Title of the article]', <em>[Journal Name]</em>, [volume]([issue]), pp. [pages]. Available at: https://doi.org/[10.xxxx/xxxxx]</span>
+            <button onClick="{{ copyHarvard }}" style="flex:0 0 auto;font-family:'Work Sans',sans-serif;font-size:12px;font-weight:600;padding:6px 14px;border-radius:999px;border:1px solid #CFC8B4;background:#FFFFFF;color:#1B4332;cursor:pointer" style-hover="background:#1B4332;color:#F7F4EC;border-color:#1B4332">{{ harvardCopyLabel }}</button>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start;background:#FAF7F0;border:1px solid #EEE8DA;border-radius:8px;padding:12px 14px">
+            <span style="flex:0 0 60px;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#8A7B4F;padding-top:3px">BibTeX</span>
+            <pre ref="{{ bibtexRef }}" style="flex:1;margin:0;font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:12px;line-height:1.6;color:#3A473C;white-space:pre-wrap">@article{surname2026,
+  author  = {[Surname, First Name]},
+  title   = {[Title of the article]},
+  journal = {[Journal Name]},
+  year    = {2026},
+  volume  = {[volume]},
+  number  = {[issue]},
+  pages   = {[pages]},
+  doi     = {[10.xxxx/xxxxx]}
+}</pre>
+            <button onClick="{{ copyBibtex }}" style="flex:0 0 auto;font-family:'Work Sans',sans-serif;font-size:12px;font-weight:600;padding:6px 14px;border-radius:999px;border:1px solid #CFC8B4;background:#FFFFFF;color:#1B4332;cursor:pointer" style-hover="background:#1B4332;color:#F7F4EC;border-color:#1B4332">{{ bibtexCopyLabel }}</button>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <div style="border:1px dashed #CFC8B4;border-radius:12px;padding:26px;background:rgba(255,255,255,0.6);font-size:13.5px;color:#6B7266">Further publications will be added here.</div>
+  </section>
+
+  <!-- ============ APPENDICES ============ -->
+  <section id="appendices" data-screen-label="Appendices" style="margin-top:64px">
+    <h2 style="margin:0 0 10px 0;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">Appendices</h2>
+    <p style="margin:0 0 22px 0;font-size:14px;line-height:1.7;color:#5C665C;max-width:680px">Supplementary material referenced by the publications above.</p>
+
+    <article id="appendix-a" style="background:#FFFFFF;border:1px solid #E7E1D2;border-left:3px solid #C9BC8F;border-radius:12px;padding:24px 28px;margin-bottom:16px">
+      <p style="margin:0 0 8px 0;font-size:11.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#8A7B4F">Appendix A · Added [12 July 2026]</p>
+      <h3 style="margin:0 0 8px 0;font-family:'Libre Baskerville',serif;font-size:17px;font-weight:700;color:#1B4332">[Appendix title — e.g. full prompt list and study protocol]</h3>
+      <p style="margin:0 0 14px 0;font-size:14px;line-height:1.7;color:#4A554A;max-width:720px">[Short description of what this appendix contains, and which publication it belongs to.]</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;font-size:13px;font-weight:600">
+        <a href="#" style="color:#8A7B4F;text-decoration:none">Download (PDF) ↓</a>
+        <a href="gallery.html" style="color:#8A7B4F;text-decoration:none">View image gallery ↗</a>
+      </div>
+    </article>
+
+    <div style="border:1px dashed #CFC8B4;border-radius:12px;padding:26px;background:rgba(255,255,255,0.6);font-size:13.5px;color:#6B7266">Further appendices will be added here.</div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer data-screen-label="Footer" style="background:#14352A;color:#E9E4D6">
+  <div style="max-width:1160px;margin:0 auto;padding:40px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
+    <div style="font-size:13.5px;line-height:1.8;color:#B9B49F">[Your Name] · [Department, University]<br>[your.email@university.ac.uk]</div>
+    <div style="display:flex;gap:20px;font-size:13.5px;font-weight:500">
+      <a href="about.html" style="color:#C9BC8F">About</a>
+      <a href="#" style="color:#C9BC8F">ORCID</a>
+      <a href="#" style="color:#C9BC8F">Google Scholar</a>
+    </div>
+  </div>
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px 28px 24px;font-size:12px;line-height:1.8;color:#8FA396">© 2026 [Your Name]. All rights reserved.</div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { copied: null };
+
+  copy(key, ref) {
+    const el = ref && ref.current;
+    if (!el) return;
+    const text = (el.innerText || el.textContent || '').trim();
+    const done = () => {
+      this.setState({ copied: key });
+      clearTimeout(this._t);
+      this._t = setTimeout(() => this.setState({ copied: null }), 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => {});
+    }
+  }
+
+  renderVals() {
+    if (!this._refs) {
+      this._refs = { apa: React.createRef(), harvard: React.createRef(), bibtex: React.createRef() };
+    }
+    const label = (k) => (this.state.copied === k ? 'Copied ✓' : 'Copy');
+    return {
+      apaRef: this._refs.apa,
+      harvardRef: this._refs.harvard,
+      bibtexRef: this._refs.bibtex,
+      copyApa: () => this.copy('apa', this._refs.apa),
+      copyHarvard: () => this.copy('harvard', this._refs.harvard),
+      copyBibtex: () => this.copy('bibtex', this._refs.bibtex),
+      apaCopyLabel: label('apa'),
+      harvardCopyLabel: label('harvard'),
+      bibtexCopyLabel: label('bibtex')
+    };
+  }
+}
+</script>
+</body>
+</html>

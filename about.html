@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="image-slot.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; background: #FAF7F0; }
+    body { font-family: 'Work Sans', sans-serif; color: #24312A; -webkit-font-smoothing: antialiased; }
+    a { color: #1B4332; }
+    a:hover { color: #8A7B4F; }
+    ::selection { background: #1B4332; color: #FAF7F0; }
+  </style>
+</helmet>
+
+<nav data-screen-label="Navigation" style="position:sticky;top:0;z-index:50;background:rgba(250,247,240,0.94);backdrop-filter:blur(8px);border-bottom:1px solid #E7E1D2">
+  <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="index.html" style="font-family:'Libre Baskerville',serif;font-size:17px;font-weight:700;text-decoration:none;color:#1B4332">[Your Name]</a>
+    <div style="display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;font-weight:500">
+      <a href="modules.html" style="text-decoration:none">Modules</a>
+      <a href="research.html" style="text-decoration:none">Research</a>
+      <a href="supervision.html" style="text-decoration:none">Supervision</a>
+      <a href="publications.html" style="text-decoration:none">Publications</a>
+      <a href="activity.html" style="text-decoration:none">Activity</a>
+      <a href="gallery.html" style="text-decoration:none">Gallery</a>
+      <a href="about.html" style="text-decoration:none;color:#8A7B4F">About</a>
+    </div>
+  </div>
+</nav>
+
+<header data-screen-label="About Header" style="background:#1B4332;color:#F7F4EC">
+  <div style="max-width:1160px;margin:0 auto;padding:56px 24px 48px 24px">
+    <p style="margin:0 0 12px 0;font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#C9BC8F">Section 07</p>
+    <h1 style="margin:0 0 14px 0;font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(30px,4.5vw,44px);line-height:1.15">About</h1>
+    <p style="margin:0;font-size:15.5px;line-height:1.7;font-weight:300;max-width:640px;color:#DDD6C4">Background, contact details and useful links.</p>
+  </div>
+</header>
+
+<main style="max-width:1160px;margin:0 auto;padding:56px 24px 80px 24px">
+
+  <section data-screen-label="Biography" style="display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start">
+    <div style="flex:0 0 auto">
+      <div style="width:200px;height:200px">
+        <image-slot id="about-portrait" shape="circle" fit="cover" placeholder="Portrait photo"></image-slot>
+      </div>
+    </div>
+    <div style="flex:1 1 360px">
+      <h2 style="margin:0 0 14px 0;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">Biography</h2>
+      <p style="margin:0 0 14px 0;font-size:15px;line-height:1.8;color:#4A554A;max-width:680px">[A paragraph about your background — education, current position, and research interests.]</p>
+      <p style="margin:0;font-size:15px;line-height:1.8;color:#4A554A;max-width:680px">[A second paragraph — teaching philosophy, wider interests, or anything else you would like readers to know.]</p>
+    </div>
+  </section>
+
+  <section data-screen-label="Education and Positions" style="margin-top:56px">
+    <h2 style="margin:0 0 22px 0;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;border-bottom:1px solid #E7E1D2;padding-bottom:12px">Education &amp; Positions</h2>
+    <div style="display:flex;gap:26px;padding:14px 8px;border-bottom:1px solid #EEE8DA;font-size:14.5px">
+      <span style="flex:0 0 130px;color:#8A7B4F;font-weight:600">[2024 — present]</span>
+      <span style="color:#3A473C">[Position, Institution]</span>
+    </div>
+    <div style="display:flex;gap:26px;padding:14px 8px;border-bottom:1px solid #EEE8DA;font-size:14.5px">
+      <span style="flex:0 0 130px;color:#8A7B4F;font-weight:600">[2020 — 2024]</span>
+      <span style="color:#3A473C">[Degree, Institution]</span>
+    </div>
+  </section>
+
+  <section data-screen-label="Useful Links" style="margin-top:56px">
+    <h2 style="margin:0 0 22px 0;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;border-bottom:1px solid #E7E1D2;padding-bottom:12px">Useful Links</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px">
+      <a href="#" style="text-decoration:none;background:#FFFFFF;border:1px solid #E7E1D2;border-radius:10px;padding:18px 20px;font-size:14px;font-weight:600;color:#1B4332">ORCID ↗</a>
+      <a href="#" style="text-decoration:none;background:#FFFFFF;border:1px solid #E7E1D2;border-radius:10px;padding:18px 20px;font-size:14px;font-weight:600;color:#1B4332">Google Scholar ↗</a>
+      <a href="#" style="text-decoration:none;background:#FFFFFF;border:1px solid #E7E1D2;border-radius:10px;padding:18px 20px;font-size:14px;font-weight:600;color:#1B4332">Institutional profile ↗</a>
+      <a href="#" style="text-decoration:none;background:#FFFFFF;border:1px solid #E7E1D2;border-radius:10px;padding:18px 20px;font-size:14px;font-weight:600;color:#1B4332">[Add a link] ↗</a>
+    </div>
+  </section>
+
+  <section data-screen-label="Contact" style="margin-top:56px">
+    <h2 style="margin:0 0 22px 0;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332;border-bottom:1px solid #E7E1D2;padding-bottom:12px">Contact</h2>
+    <p style="margin:0;font-size:15px;line-height:2;color:#4A554A">[your.email@university.ac.uk]<br>[Department, University]<br>[Building, Street, City, Postcode, United Kingdom]</p>
+  </section>
+
+</main>
+
+<footer data-screen-label="Footer" style="background:#14352A;color:#E9E4D6">
+  <div style="max-width:1160px;margin:0 auto;padding:40px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
+    <div style="font-size:13.5px;line-height:1.8;color:#B9B49F">[Your Name] · [Department, University]<br>[your.email@university.ac.uk]</div>
+    <div style="display:flex;gap:20px;font-size:13.5px;font-weight:500">
+      <a href="about.html" style="color:#C9BC8F">About</a>
+      <a href="#" style="color:#C9BC8F">ORCID</a>
+      <a href="#" style="color:#C9BC8F">Google Scholar</a>
+    </div>
+  </div>
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px 28px 24px;font-size:12px;line-height:1.8;color:#8FA396">© 2026 [Your Name]. All rights reserved.</div>
+</footer>
+</x-dc>
+</body>
+</html>

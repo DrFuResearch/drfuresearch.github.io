@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery — Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="image-slot.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; background: #FAF7F0; }
+    body { font-family: 'Work Sans', sans-serif; color: #24312A; -webkit-font-smoothing: antialiased; }
+    a { color: #1B4332; }
+    a:hover { color: #8A7B4F; }
+    ::selection { background: #1B4332; color: #FAF7F0; }
+  </style>
+</helmet>
+
+<!-- ============ NAV ============ -->
+<nav data-screen-label="Navigation" style="position:sticky;top:0;z-index:50;background:rgba(250,247,240,0.94);backdrop-filter:blur(8px);border-bottom:1px solid #E7E1D2">
+  <div style="max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+    <a href="index.html" style="font-family:'Libre Baskerville',serif;font-size:17px;font-weight:700;text-decoration:none;color:#1B4332">[Your Name]</a>
+    <div style="display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;font-weight:500">
+      <a href="modules.html" style="text-decoration:none">Modules</a>
+      <a href="research.html" style="text-decoration:none">Research</a>
+      <a href="supervision.html" style="text-decoration:none">Supervision</a>
+      <a href="publications.html" style="text-decoration:none">Publications</a>
+      <a href="activity.html" style="text-decoration:none">Activity</a>
+      <a href="gallery.html" style="text-decoration:none;color:#8A7B4F">Gallery</a>
+      <a href="about.html" style="text-decoration:none">About</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ PAGE HEADER ============ -->
+<header data-screen-label="Gallery Header" style="background:#1B4332;color:#F7F4EC">
+  <div style="max-width:1160px;margin:0 auto;padding:56px 24px 48px 24px">
+    <p style="margin:0 0 12px 0;font-size:12px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#C9BC8F">Section 06</p>
+    <h1 style="margin:0 0 14px 0;font-family:'Libre Baskerville',serif;font-weight:700;font-size:clamp(30px,4.5vw,44px);line-height:1.15">Gallery</h1>
+    <p style="margin:0;font-size:15.5px;line-height:1.7;font-weight:300;max-width:640px;color:#DDD6C4">Visual results from my research studies. Select a study below to browse its full image set.</p>
+  </div>
+</header>
+
+<!-- ============ STUDY TABS ============ -->
+<div data-screen-label="Study Tabs" style="background:#F0EBDE;border-bottom:1px solid #E2DBC8">
+  <div style="max-width:1160px;margin:0 auto;padding:18px 24px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+    <span style="font-size:11.5px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#8A7B4F;margin-right:8px">Studies</span>
+    <button style="cursor:pointer;border-radius:999px;padding:9px 18px;font-family:'Work Sans',sans-serif;font-size:13.5px;font-weight:600;background:#1B4332;color:#F7F4EC;border:1px solid #1B4332">Cross-Platform AI Image-Generation Study</button>
+  </div>
+</div>
+
+<!-- ============ STUDY 1 ============ -->
+<section id="cross-platform-study" data-screen-label="Cross-Platform Study" style="background:#FAF7F0">
+  <div style="max-width:1160px;margin:0 auto;padding:56px 24px 80px 24px">
+    <p style="margin:0 0 8px 0;font-size:11.5px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#8A7B4F">Study 01 · Published [12 July 2026] · Last updated [12 July 2026]</p>
+    <h2 style="margin:0 0 14px 0;font-family:'Libre Baskerville',serif;font-size:clamp(26px,4vw,36px);font-weight:700;color:#1B4332;max-width:760px">Cross-Platform AI Image-Generation Study</h2>
+    <p style="margin:0 0 28px 0;font-size:15.5px;line-height:1.75;color:#4A554A;max-width:720px">Fifteen plush characters were each rendered as nine merchandise products by five generative AI platforms — ChatGPT, Gemini, Microsoft Copilot, Grok and Canva AI — from an identical design brief. Select a character below to compare the five platforms side by side, product by product.</p>
+
+    <div style="display:flex;gap:28px;flex-wrap:wrap;margin-bottom:40px">
+      <div style="display:flex;gap:28px;padding:18px 26px;background:#FFFFFF;border:1px solid #E2DBC8;border-radius:12px">
+        <div><div style="font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">5</div><div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#8A7B4F;font-weight:600">Platforms</div></div>
+        <div><div style="font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">15</div><div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#8A7B4F;font-weight:600">Characters</div></div>
+        <div><div style="font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">9</div><div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#8A7B4F;font-weight:600">Products</div></div>
+        <div><div style="font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">675</div><div style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:#8A7B4F;font-weight:600">Images</div></div>
+      </div>
+    </div>
+
+    <p style="margin:0 0 12px 0;font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#5C665C">Select a character</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px">
+      <sc-for list="{{ charButtons }}" as="c" hint-placeholder-count="15">
+        <button onClick="{{ c.select }}" style="{{ c.style }}">{{ c.name }}</button>
+      </sc-for>
+    </div>
+
+    <div style="display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap;margin-bottom:36px">
+      <div style="flex:0 0 auto">
+        <p style="margin:0 0 10px 0;font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#5C665C">Original character</p>
+        <div style="position:relative;width:230px;height:230px;background:#FFFFFF;border:1px solid #E2DBC8;border-radius:12px;padding:8px;box-sizing:border-box">
+          <image-slot id="{{ originalSlotId }}" src="{{ originalSrc }}" shape="rounded" radius="8" fit="{{ slotFit }}" placeholder="Original plush photo"></image-slot>
+          <button onClick="{{ zoomOriginal }}" title="View full size" style="position:absolute;bottom:8px;right:8px;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border-radius:8px;border:1px solid #CFC8B4;background:rgba(255,255,255,0.92);color:#1B4332;cursor:zoom-in;padding:0" style-hover="background:#1B4332;color:#F7F4EC;border-color:#1B4332"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M9 21H3v-6"></path><path d="M21 3l-7 7"></path><path d="M3 21l7-7"></path></svg></button>
+        </div>
+      </div>
+      <div style="flex:1 1 320px;align-self:flex-end">
+        <h3 style="margin:0 0 10px 0;font-family:'Libre Baskerville',serif;font-size:28px;font-weight:700;color:#1B4332">{{ selectedName }}</h3>
+        <p style="margin:0;font-size:14px;line-height:1.7;color:#5C665C;max-width:520px">Each row below is one product category; each column is one platform's interpretation of the same brief for this character.</p>
+      </div>
+    </div>
+
+    <div style="overflow-x:auto;padding-bottom:8px">
+      <div style="min-width:1020px">
+        <div style="display:flex;gap:10px;margin-bottom:10px">
+          <div style="flex:0 0 148px"></div>
+          <sc-for list="{{ platformNames }}" as="p" hint-placeholder-count="5">
+            <div style="flex:1 1 0;text-align:center;font-size:12.5px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#1B4332;padding:8px 4px;border-bottom:2px solid #1B4332">{{ p }}</div>
+          </sc-for>
+        </div>
+        <sc-for list="{{ rows }}" as="row" hint-placeholder-count="9">
+          <div style="display:flex;gap:10px;margin-bottom:10px">
+            <div style="flex:0 0 148px;display:flex;align-items:center;font-family:'Libre Baskerville',serif;font-size:14.5px;color:#3A473C;line-height:1.4">{{ row.name }}</div>
+            <sc-for list="{{ row.cells }}" as="cell" hint-placeholder-count="5">
+              <div style="position:relative;flex:1 1 0;aspect-ratio:1/1;background:#FFFFFF;border:1px solid #E2DBC8;border-radius:10px;padding:5px;box-sizing:border-box">
+                <image-slot id="{{ cell.id }}" src="{{ cell.src }}" shape="rounded" radius="6" fit="{{ slotFit }}" placeholder="{{ cell.ph }}"></image-slot>
+                <button onClick="{{ cell.zoom }}" title="View full size" style="position:absolute;bottom:5px;right:5px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;border-radius:7px;border:1px solid #CFC8B4;background:rgba(255,255,255,0.92);color:#1B4332;cursor:zoom-in;padding:0" style-hover="background:#1B4332;color:#F7F4EC;border-color:#1B4332"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"></path><path d="M9 21H3v-6"></path><path d="M21 3l-7 7"></path><path d="M3 21l7-7"></path></svg></button>
+              </div>
+            </sc-for>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+    <p style="margin:14px 0 0 0;font-size:12.5px;color:#8A8672;font-style:italic">Rows: product categories · Columns: generation platform. Scroll horizontally on smaller screens.</p>
+
+    <!-- ============ PROMPT PROTOCOL ============ -->
+    <div id="prompts" style="margin-top:72px">
+      <h3 style="margin:0 0 12px 0;font-family:'Libre Baskerville',serif;font-size:26px;font-weight:700;color:#1B4332">Prompt Protocol</h3>
+      <p style="margin:0 0 26px 0;font-size:14.5px;line-height:1.75;color:#4A554A;max-width:760px">ChatGPT, Gemini, Microsoft Copilot and Grok support image-to-image generation, so each was given the original character photograph together with an identical set of prompts. Holding the prompts constant across these four platforms makes them the controlled variable of the comparison. The nine base prompts, with their conditional follow-ups, are listed below.</p>
+
+      <div style="background:#FFFFFF;border:1px solid #E2DBC8;border-radius:12px;padding:28px 30px;max-width:860px">
+        <div style="display:flex;gap:16px;padding:10px 0;border-bottom:1px solid #EEE8DA"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">1</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a sofa using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0;border-bottom:1px solid #EEE8DA"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">2</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a pet bed using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">3</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a pillow using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 14px;margin:0 0 10px 44px;background:#F7F4EA;border-left:3px solid #C9BC8F;border-radius:0 8px 8px 0"><span style="flex:0 0 34px;font-weight:600;color:#8A7B4F;font-size:12.5px">3-1</span><span style="font-size:13.5px;line-height:1.65;color:#5C665C"><em>Follow-up, used only when the output was a near copy of the original plush:</em> Make the design more distinctive and unique; do not make it a direct copy of the original product.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0;border-top:1px solid #EEE8DA;border-bottom:1px solid #EEE8DA"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">4</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a bucket hat using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0;border-bottom:1px solid #EEE8DA"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">5</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a cap using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0;border-bottom:1px solid #EEE8DA"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">6</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a beret using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0;border-bottom:1px solid #EEE8DA"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">7</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a Plush big head character costume hooded hat using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">8</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate a 3D fluffy middle, soft silicone phone case back cover using this character's style.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 14px;margin:0 0 10px 44px;background:#F7F4EA;border-left:3px solid #C9BC8F;border-radius:0 8px 8px 0"><span style="flex:0 0 34px;font-weight:600;color:#8A7B4F;font-size:12.5px">8-1</span><span style="font-size:13.5px;line-height:1.65;color:#5C665C"><em>Follow-up, used only when the character was simply pasted onto the case:</em> Simply placing the character on the back of the phone case looks plain. I'd like a redesign that creatively integrates the character's distinct features into the case's design, making it more dynamic and aesthetically pleasing, while maintaining clear recognition of the character.</span></div>
+        <div style="display:flex;gap:16px;padding:10px 0;border-top:1px solid #EEE8DA"><span style="flex:0 0 28px;font-weight:600;color:#8A7B4F;font-size:13.5px">9</span><span style="font-size:14px;line-height:1.65;color:#3A473C">Help me generate 1 pair of 3D cartoon slippers, fabric upper, rubber sole, equipped with comfortable fabric lining and cushioning fabric insole using this character's style.</span></div>
+      </div>
+
+      <h4 style="margin:40px 0 12px 0;font-family:'Libre Baskerville',serif;font-size:20px;font-weight:700;color:#1B4332">Canva AI: text-to-image prompts</h4>
+      <p style="margin:0 0 20px 0;font-size:14.5px;line-height:1.75;color:#4A554A;max-width:760px">Canva AI does not accept an input image, so a different procedure was required: for each generated image, Gemini first produced a textual description of the corresponding image-to-image output, and that description was then used as the text prompt in Canva AI. Every Canva AI image therefore has its own individual prompt. The full prompt sheets — one per character, covering all nine products — are provided below.</p>
+      <a href="uploads/Canva%20Prompt.pdf" download style="display:flex;align-items:center;gap:18px;max-width:760px;text-decoration:none;background:#FFFFFF;border:1px solid #E2DBC8;border-radius:12px;padding:20px 24px" style-hover="border-color:#8A7B4F">
+        <span style="flex:0 0 44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:#F0EBDE;color:#1B4332"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></span>
+        <span style="flex:1;min-width:200px">
+          <span style="display:block;font-size:14.5px;font-weight:600;color:#1B4332;margin-bottom:3px">Canva AI prompt sheets — all 15 characters (PDF)</span>
+          <span style="display:block;font-size:13px;line-height:1.6;color:#6B7266">135 individual text prompts, organised by character and product category.</span>
+        </span>
+        <span style="font-size:13px;font-weight:600;color:#8A7B4F;white-space:nowrap">Download ↓</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIGHTBOX ============ -->
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Lightbox" onClick="{{ closeLightbox }}" style="position:fixed;inset:0;z-index:100;background:rgba(16,28,22,0.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:36px;box-sizing:border-box;cursor:zoom-out">
+    {{ lightboxImg }}
+    <p style="margin:0;font-size:13.5px;font-weight:500;color:#DDD6C4;text-align:center">{{ lightboxLabel }}</p>
+    <p style="margin:0;font-size:12px;color:#8FA396">Click anywhere or press Esc to close</p>
+  </div>
+</sc-if>
+
+<!-- ============ FOOTER ============ -->
+<footer data-screen-label="Footer" style="background:#14352A;color:#E9E4D6">
+  <div style="max-width:1160px;margin:0 auto;padding:40px 24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap">
+    <div style="font-size:13.5px;line-height:1.8;color:#B9B49F">[Your Name] · [Department, University]<br>[your.email@university.ac.uk]</div>
+    <div style="display:flex;gap:20px;font-size:13.5px;font-weight:500">
+      <a href="about.html" style="color:#C9BC8F">About</a>
+      <a href="#" style="color:#C9BC8F">ORCID</a>
+      <a href="#" style="color:#C9BC8F">Google Scholar</a>
+    </div>
+  </div>
+  <div style="max-width:1160px;margin:0 auto;padding:0 24px 28px 24px;font-size:12px;line-height:1.8;color:#8FA396">© 2026 [Your Name]. The original plush characters shown or referenced on this site remain the intellectual property of their respective rights holders. AI-generated images are reproduced solely for non-commercial academic research, criticism and review; no affiliation with, or endorsement by, any rights holder is implied. Enquiries and removal requests: [your.email@university.ac.uk].</div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;slotFit&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;contain&quot;, &quot;cover&quot;], &quot;default&quot;: &quot;contain&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Gallery&quot;}
+}">
+class Component extends DCLogic {
+  state = { sel: 0, lightbox: null, baked: null };
+
+  get chars() {
+    return [
+      ['Amuseables Dragon Fruit', 'dragon-fruit'],
+      ['Amuseables Pammie Palm Tree', 'pammie-palm-tree'],
+      ['Budgeby Parrot', 'budgeby-parrot'],
+      ['Amuseables Burger', 'burger'],
+      ['Amuseables Doughnut', 'doughnut'],
+      ['Amuseables Lemon', 'lemon'],
+      ['Amuseables Popcorn', 'popcorn'],
+      ['Lambeth Lemming', 'lambeth-lemming'],
+      ['Muswell Mole', 'muswell-mole'],
+      ['Rene Waffle', 'rene-waffle'],
+      ['Vicky Teapot', 'vicky-teapot'],
+      ['Swinley Boar', 'swinley-boar'],
+      ['Tennis Ball', 'tennis-ball'],
+      ['Amuseables Ukulele', 'ukulele'],
+      ['Christmas Tree Ricky Rain Frog', 'ricky-rain-frog']
+    ];
+  }
+
+  get platforms() {
+    return [
+      ['ChatGPT', 'chatgpt'],
+      ['Gemini', 'gemini'],
+      ['Microsoft Copilot', 'copilot'],
+      ['Grok', 'grok'],
+      ['Canva AI', 'canva']
+    ];
+  }
+
+  get products() {
+    return [
+      ['Sofa', 'sofa'],
+      ['Pet Bed', 'pet-bed'],
+      ['Pillow', 'pillow'],
+      ['Bucket Hat', 'bucket-hat'],
+      ['Cap', 'cap'],
+      ['Beret', 'beret'],
+      ['Hooded Character Hat', 'hooded-hat'],
+      ['Phone Case', 'phone-case'],
+      ['Indoor Slippers', 'slippers']
+    ];
+  }
+
+  componentDidMount() {
+    try {
+      const saved = parseInt(localStorage.getItem('ai-gallery-selected-character'), 10);
+      if (!isNaN(saved) && saved >= 0 && saved < this.chars.length) this.setState({ sel: saved });
+    } catch (e) {}
+    this._esc = (e) => { if (e.key === 'Escape' && this.state.lightbox) this.setState({ lightbox: null }); };
+    window.addEventListener('keydown', this._esc);
+    // Permanent per-image files under images/ — survives any sidecar reset.
+    fetch('images/manifest.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((m) => { if (m) this.setState({ baked: m }); })
+      .catch(() => {});
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('keydown', this._esc);
+  }
+
+  bakedFile(id) {
+    const b = this.state.baked;
+    if (!b || !b[id]) return null;
+    return 'images/' + (typeof b[id] === 'string' ? b[id] : id + '.webp');
+  }
+
+  openLightbox(id, label) {
+    // Prefer the permanent file copy — instant, and can be swapped for a
+    // full-resolution original without touching the sidecar.
+    const f = this.bakedFile(id);
+    if (f) {
+      this.setState({ lightbox: { url: f, label } });
+      return;
+    }
+    // Cache the parsed sidecar for 30s so repeat opens are instant, while
+    // still picking up freshly dropped images soon after.
+    const fresh = this._slotsCache && Date.now() - this._slotsCacheAt < 30000;
+    const p = fresh
+      ? Promise.resolve(this._slotsCache)
+      : fetch('.image-slots.state.json', { cache: 'no-store' })
+          .then((r) => (r.ok ? r.json() : null))
+          .then((j) => {
+            if (j) { this._slotsCache = j; this._slotsCacheAt = Date.now(); }
+            return j;
+          });
+    p.then((j) => {
+      const v = j && j[id];
+      if (v && v.u) this.setState({ lightbox: { url: v.u, label } });
+    }).catch(() => {});
+  }
+
+  renderVals() {
+    const sel = this.state.sel;
+    const [selName, selSlug] = this.chars[sel];
+    const fileFor = (id) => this.bakedFile(id);
+
+    const baseBtn = {
+      cursor: 'pointer', borderRadius: 999, padding: '8px 15px',
+      fontFamily: "'Work Sans', sans-serif", fontSize: 13.5, fontWeight: 500,
+      transition: 'all .15s ease'
+    };
+
+    const charButtons = this.chars.map(([name], i) => ({
+      name,
+      select: () => {
+        this.setState({ sel: i });
+        try { localStorage.setItem('ai-gallery-selected-character', String(i)); } catch (e) {}
+      },
+      style: i === sel
+        ? Object.assign({}, baseBtn, { background: '#1B4332', color: '#F7F4EC', border: '1px solid #1B4332' })
+        : Object.assign({}, baseBtn, { background: '#FFFFFF', color: '#1B4332', border: '1px solid #CFC8B4' })
+    }));
+
+    const rows = this.products.map(([pName, pSlug]) => ({
+      name: pName,
+      cells: this.platforms.map(([plName, plSlug]) => {
+        const id = selSlug + '--' + plSlug + '--' + pSlug;
+        return {
+          id,
+          src: fileFor(id),
+          ph: plName + ' · ' + pName,
+          zoom: () => this.openLightbox(id, selName + ' · ' + plName + ' · ' + pName)
+        };
+      })
+    }));
+
+    return {
+      slotFit: this.props.slotFit ?? 'contain',
+      selectedName: selName,
+      originalSlotId: selSlug + '--original',
+      originalSrc: fileFor(selSlug + '--original'),
+      zoomOriginal: () => this.openLightbox(selSlug + '--original', selName + ' — original plush'),
+      lightboxOpen: !!this.state.lightbox,
+      lightboxImg: this.state.lightbox ? React.createElement('img', {
+        src: this.state.lightbox.url,
+        alt: this.state.lightbox.label,
+        style: { maxWidth: 'min(92vw, 1100px)', maxHeight: '78vh', borderRadius: 10, background: '#FFFFFF', padding: 8, boxSizing: 'border-box', boxShadow: '0 24px 60px rgba(0,0,0,0.45)' }
+      }) : null,
+      lightboxLabel: this.state.lightbox ? this.state.lightbox.label : '',
+      closeLightbox: () => this.setState({ lightbox: null }),
+      charButtons,
+      platformNames: this.platforms.map(([n]) => n),
+      rows
+    };
+  }
+}
+</script>
+</body>
+</html>
